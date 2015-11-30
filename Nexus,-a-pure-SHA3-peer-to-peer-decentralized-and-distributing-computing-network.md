@@ -21,6 +21,9 @@ Nexus employs two Niro mining channels each using SHA3 functions skein and Kecca
 Bitcoin minting is regulated by the difficulty and the block reward halving which can cause issues of inflation / deflation if large amounts of computing power jump on and off the mining network.
 Nexus has a reserve system built into it which release a small amount of Niro into reserves to be used in block production every minute. The makes the minting of Niro independent of block production rates or difficulty adjustments. This prevents a common problem known as “instamining”.
 
+**Variable Interest - Nexus-Proof-of-Stake**
+Nexus Proof-of-Stake or nPoS allows variable staking depending on Trust Weight.  Trust Weight is gained over time by operating a Trust Node (a staking node).  As nodes develop more trust by staying online for longer periods of time, they also are rewarded higher staking rates.
+
 **No Fees**
 Bitcoin is a deflationary currency, which means that it will slowly deflate once the mining has completed its complete distribution. This is due to bitcoins being able to be burned, and also prompts the need for transaction fees.
 Nexus allow free Niro transactions and slight inflation for the miners to keep a stimulated mining industry keeping the network secure over time.
@@ -58,6 +61,3 @@ Nexus Transactions process 10x faster than Bitcoin transactions.
 
 **Useful Work**
 Niro has a Prime channel for CPU miners which searches for Dense Prime Clusters, that will help number theorists determine the density of prime numbers larger than 308 digits on average. This is because Niro CPU miners are searching from an SK1024 hash, up to 2^64 integers past, to find a cluster that fits the given difficulty.
-
-**Variable Interest**
-Nexus Proof-of-Stake or nPoS allows variable staking depending on Trust Weight.  Trust Weight is gained over time by operating a Trust Node (a staking node).  As nodes develop more trust by staying online for longer periods of time, they also are rewarded higher staking rates.
