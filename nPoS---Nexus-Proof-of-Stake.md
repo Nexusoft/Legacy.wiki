@@ -1,5 +1,4 @@
 Nexus 2.0: Introducing Final Testnet Release for nPoS
-If all goes well and I see network functioning properly, then I can move to release. I'd say a good week's worth of data should sufficiently cover to my levels of veracity.
 
 Let me recap what Nexus Proof of Stake has settled into as far as features:
 
