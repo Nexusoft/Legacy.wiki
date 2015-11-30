@@ -24,6 +24,8 @@ Nexus has a reserve system built into it which release a small amount of Niro in
 **Variable Interest - Nexus-Proof-of-Stake**
 Nexus Proof-of-Stake or nPoS allows variable staking depending on Trust Weight.  Trust Weight is gained over time by operating a Trust Node (a staking node).  As nodes develop more trust by staying online for longer periods of time, they also are rewarded higher staking rates.
 
+https://github.com/Nexusoft/Nexus/wiki/nPoS---Nexus-Proof-of-Stake
+
 **No Fees**
 Bitcoin is a deflationary currency, which means that it will slowly deflate once the mining has completed its complete distribution. This is due to bitcoins being able to be burned, and also prompts the need for transaction fees.
 Nexus allow free Niro transactions and slight inflation for the miners to keep a stimulated mining industry keeping the network secure over time.
