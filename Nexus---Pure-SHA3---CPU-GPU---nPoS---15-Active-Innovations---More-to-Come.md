@@ -1,13 +1,23 @@
 SHA3
+
 571 bit keys
+
 Decentral Checkpoints
+
 New difficulty adjustments
+
 CPU + GPU fair mining
+
 Distribution Reward System
+
 Reward Curve
+
 Time Clocks
+
 10x faster then bitcoin
+
 Interest
+
 Trust Keys
 
 **Advanced Security**
