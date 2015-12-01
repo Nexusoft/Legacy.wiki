@@ -15,7 +15,7 @@ Nexus retargets every block using an asymmetrical approach allowing the difficul
 
 **Mining**
 The mining used in Bitcoin is searching for a 256 bit SHA2 hash of a given difficulty.
-Nexus employs two Niro mining channels each using SHA3 functions skein and Keccak to produce an SK1024 hash. One channel is optimized towards GPU/FPGA/ASIC, while the other is optimized towards CPU miners with eventual GPU mining as the network grows and more users contribute development.
+Nexus employs two Nexus mining channels each using SHA3 functions skein and Keccak to produce an SK1024 hash. One channel is optimized towards GPU/FPGA/ASIC, while the other is optimized towards CPU miners with eventual GPU mining as the network grows and more users contribute development.
 
 **Minting**
 Bitcoin minting is regulated by the difficulty and the block reward halving which can cause issues of inflation / deflation if large amounts of computing power jump on and off the mining network.
@@ -46,18 +46,18 @@ Niro uses radioactive decay equations to reduce the block reward every minute pr
 
 **Syncless Wallets**
 All Bitcoin wallets must synchronize the chain which can takes days at times depending on network load.
-Niro uses the Node Trust and Lite LLP to allow nodes to verify their coin holdings by the relay network’s trust, compared to Bitcoin which it must be verified independently. This allows wallets to still verify their holdings, while allowing the system to remain decentralized as there will be layers of the network that hold varying degrees of trust to all carry different aspects of the transaction processing load.
+Nexus uses the Node Trust and Lite LLP to allow nodes to verify their coin holdings by the relay network’s trust, compared to Bitcoin which it must be verified independently. This allows wallets to still verify their holdings, while allowing the system to remain decentralized as there will be layers of the network that hold varying degrees of trust to all carry different aspects of the transaction processing load.
 Bitcoin time syncing uses a median time to synchronize the clocks to within a 4 hour minimum drift
 
 **Timestamps**
 Nexus has its own protocol dedicated to time keeping allowing the minimum drift to be 20 seconds
 
 **More Info:**
-Niro implements what is termed the “Core LLP”. This is responsible for the core time functions, as well asunifying the network to a single clock. It is always checking the clock’s current time against itself, to detect if the clock was changed. This happens either by a user’s manual adjustments, or by an operating system synchronizing with a global time server to bring their clocks back on track. This is due to a hardware limitation, where physical computers all see time slightly different from each other, causing their clocks to read very different times, even if synchronized.
+Nexus implements what is termed the “Core LLP”. This is responsible for the core time functions, as well asunifying the network to a single clock. It is always checking the clock’s current time against itself, to detect if the clock was changed. This happens either by a user’s manual adjustments, or by an operating system synchronizing with a global time server to bring their clocks back on track. This is due to a hardware limitation, where physical computers all see time slightly different from each other, causing their clocks to read very different times, even if synchronized.
 This directed the design of the Unified Time System, that builds a moving average of their offset to the unified clock, checking their time to clock every 10 minutes. This keeps their offset adjusting to their clock’s drifting. This allows Coin Shield to synchronize the clocks to within a few seconds of each other, keeping difficulty adjustments smooth, preventing time warp attacks, and allowing time based securities to be developed around it.
 
 **Transaction Processing**
 Nexus Transactions process 10x faster than Bitcoin transactions.
 
 **Useful Work**
-Niro has a Prime channel for CPU miners which searches for Dense Prime Clusters, that will help number theorists determine the density of prime numbers larger than 308 digits on average. This is because Niro CPU miners are searching from an SK1024 hash, up to 2^64 integers past, to find a cluster that fits the given difficulty.
+Nexus has a Prime channel for CPU miners which searches for Dense Prime Clusters, that will help number theorists determine the density of prime numbers larger than 308 digits on average. This is because Niro CPU miners are searching from an SK1024 hash, up to 2^64 integers past, to find a cluster that fits the given difficulty.
