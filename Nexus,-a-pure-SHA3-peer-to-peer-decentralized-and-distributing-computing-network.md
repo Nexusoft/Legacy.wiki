@@ -2,8 +2,8 @@ Nexus features include SHA3, 571 bit keys, Decentralized Checkpoints, New diffic
 
 **Advanced Security**
 Bitcoin uses a maximum of 256 bits for the hashing using Secure Hashing Algorithm V2. The second point of 256 bit cryptography used in Bitcoin is that of the asymmetrical encryption used in the generation of receiving addresses, which puts the private keys to 256 bit output length, and the public keys after 2 rounds of SHA2 hashing and RIPEMD160 to 160 bit output length.
-Niro uses 1024 bit hashing for block hashes using Skein and Keccak. 512 bit hashing for transaction hashes, and 256 bit hashing for address hashing.
-The private keys that Niro uses are 571 bit giving Niro the strongest quantum resistance compared to any other coin so far developed.
+Nexus uses 1024 bit hashing for block hashes using Skein and Keccak. 512 bit hashing for transaction hashes, and 256 bit hashing for address hashing.
+The private keys that Nexus uses are 571 bit giving Nexus the strongest quantum resistance compared to any other cryptocurrency so far developed.
 
 **Decentralized Checkpoints**
 Bitcoin checkpoints have to be hard coded into the program and compiled into new binaries to allow the blockchain to be secured before that given checkpoint.
