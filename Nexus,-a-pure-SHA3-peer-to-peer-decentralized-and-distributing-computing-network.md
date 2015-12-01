@@ -54,7 +54,7 @@ Nexus has its own protocol dedicated to time keeping allowing the minimum drift 
 
 **More Info:**
 Nexus implements what is termed the “Core LLP”. This is responsible for the core time functions, as well asunifying the network to a single clock. It is always checking the clock’s current time against itself, to detect if the clock was changed. This happens either by a user’s manual adjustments, or by an operating system synchronizing with a global time server to bring their clocks back on track. This is due to a hardware limitation, where physical computers all see time slightly different from each other, causing their clocks to read very different times, even if synchronized.
-This directed the design of the Unified Time System, that builds a moving average of their offset to the unified clock, checking their time to clock every 10 minutes. This keeps their offset adjusting to their clock’s drifting. This allows Coin Shield to synchronize the clocks to within a few seconds of each other, keeping difficulty adjustments smooth, preventing time warp attacks, and allowing time based securities to be developed around it.
+This directed the design of the Unified Time System, that builds a moving average of their offset to the unified clock, checking their time to clock every 10 minutes. This keeps their offset adjusting to their clock’s drifting. This allows Nexus to synchronize the clocks to within a few seconds of each other, keeping difficulty adjustments smooth, preventing time warp attacks, and allowing time based securities to be developed around it.
 
 **Transaction Processing**
 Nexus Transactions process 10x faster than Bitcoin transactions.
