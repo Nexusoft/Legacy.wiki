@@ -42,7 +42,7 @@ Nexus prevents these two issues by allowing reversible transactions, and 2 way s
 
 **Rewards**
 Bitcoin minting is controlled by block reward halving every 4 years which slowly reduces the block rewards over steps in time, to act as an exponential decay model in steps.
-Niro uses radioactive decay equations to reduce the block reward every minute preventing shock to the market and mining industry when block rewards half.
+Nexus uses radioactive decay equations to reduce the block reward every minute preventing shock to the market and mining industry when block rewards half.
 
 **Syncless Wallets**
 All Bitcoin wallets must synchronize the chain which can takes days at times depending on network load.
