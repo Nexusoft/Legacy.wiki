@@ -1,4 +1,4 @@
-Following will include detailed definitions of all terms used in the context of this paper, in order to clarify usage and formulate a better image to the reader.
+Following will include detailed definitions of all terms used in the context of this wiki, in order to clarify usage and formulate a better image to the reader.
 
 **51% Attack** – network attack resulting from a miner having more than 51% of the block production power.
 
