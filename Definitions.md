@@ -2,8 +2,6 @@ Following will include detailed definitions of all terms used in the context of 
 
 **51% Attack** – network attack resulting from a miner having more than 51% of the block production power.
 
-**Approved News Sources** – News sites that have been approved by the community as containing valid information regarding asset development or current events. 
-
 **Block** – a secure data object created by miners that proves the spent inputs and outputs of transactions
 
 **Block Chain** – a list of blocks starting from genesis, linked together by their hashes. This is what stores all transactions sent out over the network. This forms the trunk of the Block Tree.
