@@ -1,4 +1,4 @@
-# Decentralized Currency
+# A Decentralized Currency
 Following will include details and descriptions, to explain the inner workings of Nexus Core: the Peer to Peer network that allows monetary transfer between parties across the world.
 
 ## 1. Minting
