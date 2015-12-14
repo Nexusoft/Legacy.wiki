@@ -1,4 +1,4 @@
-Updates Coming in Full 0.2.1 Release will include:
+### Updates Coming in Full 0.2.1 Release will include:
 
 1. Trust Key Penalties to deprecate Trust Key Expiration.
 2. Possible Trust Key Reactivation.
@@ -6,7 +6,7 @@ Updates Coming in Full 0.2.1 Release will include:
 4. Mining LLP Version 1.1 Update from Pool Server
 5. Possible Sequencing of UTXO into larger outputs every X blocks for Developer and Recycler Addresses.
 
-Updates Coming in Full 0.2.2 Release will include:
+### Updates Coming in Full 0.2.2 Release will include:
 
 1. LLP Messaging Integration for Better Network Communication
 2. More Messaging Commands due to LLP integration allowing Core level Functions to Exist in greater efficiency.
@@ -14,7 +14,7 @@ Updates Coming in Full 0.2.2 Release will include:
 4. Auto - re-forking besides just Reorganizations. Detect when your node is on a fork and automatically resolve.
 5. Consensus algorithms by voting with trust key.
 
-Updates Coming in Full 0.3.0 Release will include:
+### Updates Coming in Full 0.3.0 Release will include:
 
 1. LLD database integration.
 2. Light Blocks due to Memory Pool Synchronization Protocol
