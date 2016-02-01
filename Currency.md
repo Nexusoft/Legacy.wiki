@@ -1,5 +1,5 @@
 # A Decentralized Currency
-Following will include details and descriptions, to explain the inner workings of Nexus Core: the Peer to Peer network that allows monetary transfer between parties across the world using the Nexus cryptocurrency known as the NIRO (near-oh).
+Following will include details and descriptions, to explain the inner workings of Nexus Core: the Peer to Peer network that allows monetary transfer between parties across the world using the Nexus cryptocurrency known as the NIRO (near-roh).
 
 ## 1. Minting
 Nexus Core has a precisely designed minting system that keeps the production matched to decay curves. This ensures that the supply generation of the currency can not be changed from its mathematical course. This is not an estimated number; it is a precise number, maintained by the following components.
